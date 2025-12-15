@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Connect Senior",
+  "description": "A chat application designed for seniors to connect with friends and AI companions.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
